@@ -1,0 +1,106 @@
+/* Navbar.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fira Code', monospace;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 40px;
+}
+
+.Navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.Logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+}
+
+.logo-img img {
+    width: 28px;
+    height: 28px;
+}
+
+.Logo h1 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* NAV LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #cfd3dc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links li a span {
+    color: #ff3b3b;
+    margin-right: 2px;
+}
+
+.nav-links li a:hover {
+    color: #ffffff;
+}
+
+/* LANGUAGE SELECT */
+.lang-select select {
+    background: transparent;
+    border: none;
+    color: #cfd3dc;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+.lang-select option {
+    background: #1f242d;
+    color: #fff;
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+}
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .nav-links {
+        display: none;
+    }
+    .burger {
+        display: block;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 20px 25px;
+    }
+
+}

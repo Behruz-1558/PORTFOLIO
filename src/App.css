@@ -1,0 +1,33 @@
+@font-face {
+  font-family: fireCode;
+  src: url(../public/Fira_Code/static/FiraCode-SemiBold.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: fireCode, monospace;
+  background-color: #282C33;
+}
+
+.contact {
+  position: fixed;
+  left: 30px;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  justify-items: center;
+}
+
+.lines {
+  width: 2px;
+  height: 150px;
+  background: #b8bcc6;
+  margin-bottom: 20px;
+}
+
+@media screen and (max-width: 1400px) {
+  .contact {
+    display: none;
+  }
+}

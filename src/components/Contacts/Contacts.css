@@ -1,0 +1,130 @@
+.contacts {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 0;
+  font-family: 'Fira Code', monospace;
+  color: #cbd5e1;
+}
+
+/* ===== TITLE ===== */
+.title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.title h1 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.title h1 span {
+  color: #a855f7;
+}
+
+.line {
+  flex: 1;
+  height: 2px;
+  background-color: #ef4444;
+}
+
+/* ===== MAIN ===== */
+.contact-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* Chap text */
+.contact-text {
+  max-width: 520px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #9ca3af;
+}
+
+/* ===== CONTACT BOX ===== */
+.contact-box {
+  border: 1px solid #9ca3af;
+  padding: 20px 24px;
+  width: 260px;
+}
+
+.contact-box h2 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #e5e7eb;
+}
+
+/* Contact item */
+.contact-box p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+/* Icon */
+.contact-box img {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 1024px) {
+  .contact-main {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .title h1 {
+    font-size: 26px;
+  }
+
+  .contact-main {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .contact-text {
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  .contact-box {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    gap: 12px;
+  }
+
+  .title h1 {
+    font-size: 22px;
+  }
+
+  .line {
+    height: 1.5px;
+  }
+
+  .contact-box {
+    padding: 16px 18px;
+  }
+
+  .contact-box h2 {
+    font-size: 15px;
+  }
+
+  .contact-box p {
+    font-size: 13px;
+  }
+}
