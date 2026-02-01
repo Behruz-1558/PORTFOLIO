@@ -20,9 +20,9 @@ function Footer() {
         <div className="footer-right">
           <h4>Media</h4>
           <div className="media-icons">
-            <a href="#"><i className="icon github"></i></a>
-            <a href="#"><i className="icon figma"></i></a>
-            <a href="#"><i className="icon discord"></i></a>
+            <a href="#"><i className="icon github"><img src="./icon/Github.png" alt="" /></i></a>
+            <a href="#"><i className="icon figma"><img src="./icon/Email.svg" alt="" /></i></a>
+            <a href="#"><i className="icon discord"><img src="./icon/Telegram.png" alt="" /></i></a>
           </div>
         </div>
       </div>

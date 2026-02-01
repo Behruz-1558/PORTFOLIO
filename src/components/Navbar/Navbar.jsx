@@ -1,7 +1,10 @@
 import React from 'react'
+import { NavLink } from 'react-router-dom'
 import './Navbar.css'
 
 function Navbar() {
+
+
     return (
         <div className="container">
             <div className="Navbar">
@@ -13,10 +16,11 @@ function Navbar() {
                         <h1>BiXeY</h1>
                     </div>
                     <ul className="nav-links">
-                        <li><a href="#"><span>#</span>home</a></li>
-                        <li><a href="#"><span>#</span>works</a></li>
-                        <li><a href="#"><span>#</span>about-me</a></li>
-                        <li><a href="#"><span>#</span>contacts</a></li>
+
+                        <li><NavLink to="/"><span>#</span>home</NavLink></li>
+                        <li><NavLink to="/works"><span>#</span>works</NavLink></li>
+                        <li><NavLink to="/about-me"><span>#</span>about-me</NavLink></li>
+                        <li><NavLink to="/contacts"><span>#</span>contacts</NavLink></li>
                     <div className="lang-select">
                         <select id="language">
                             <option value="en">EN</option>
@@ -25,7 +29,7 @@ function Navbar() {
                         </select>
                     </div>
                     </ul>
-                    <div className="burger">
+                    <div className="burger" onClick={() => setIsOpen(!isOpen)}>
                         <div className="line1"></div>
                         <div className="line2"></div>
                         <div className="line3"></div>

@@ -97,23 +97,8 @@
   opacity: 1;
 }
 
-/* Icons */
-.github {
-  mask-image: url('./icon/Github.png');
-  -webkit-mask-image: url('./icon/Github.png');
-}
 
-.figma {
-  mask-image: url('./icon/Telegram.png');
-  -webkit-mask-image: url('./icon/Telegram.png');
-}
 
-.discord {
-  mask-image: url('./icon/Email.svg');
-  -webkit-mask-image: url('./icon/Email.svg');
-}
-
-/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
   .footer-content {
     flex-direction: column;

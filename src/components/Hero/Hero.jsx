@@ -20,9 +20,9 @@ function Hero() {
                     </div>
                 </div>
             </div>
-            <div class="quote">
+            <div className="quote">
                 <p>With great power comes great electricity bill</p>
-                <span class="author">- Dr. Who</span>
+                <span className="author">- Dr. Who</span>
             </div>
 
         </div>
